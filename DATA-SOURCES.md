@@ -34,4 +34,4 @@
 
 사용자의 직접 갱신은 두 고정 권역명을 공식 공개 JSON endpoint로 CORS 조회합니다. 사용자 좌표·이름·팀 자료를 보내지 않으며 실패 시 이전 값과 시각을 유지합니다. 공개 화면의 내부 endpoint나 CORS 정책이 바뀌면 갱신이 중단될 수 있습니다. 페이지의 원문 링크에서 확인할 수 있습니다.
 
-Leaflet·robust-predicates 라이선스는 각 `vendor/` 하위 LICENSE에 있습니다. 원본 PDF·인터뷰 원문·Google 문서·내부 수집 자료는 정적 폴더에 포함하지 않습니다. 현재 외부 게시·QR 배포는 수행하지 않았습니다.
+Leaflet·robust-predicates 라이선스는 각 `vendor/` 하위 LICENSE에 있습니다. 원본 PDF·인터뷰 원문·Google 문서·내부 수집 자료는 정적 폴더에 포함하지 않습니다. 2026-11-19부터 https://tourtogether.github.io 에 공개했고, QR·포스터·인스타그램으로 홍보했습니다.
